@@ -29,9 +29,9 @@ Techyizu is a non-profit organization that depends on generous donors to keep it
 Techyizu is an open volunteer-based organization.  Please come to one of our organizing meetings:
 
 `
-Saturday, 12 noon 
-P2 Hero Center
-28 East Yuyuan Road, Building 3, Floor 1
-Shanghai, China
+    Saturday, 12 noon 
+    P2 Hero Center
+    28 East Yuyuan Road, Building 3, Floor 1
+    Shanghai, China
 `
 
