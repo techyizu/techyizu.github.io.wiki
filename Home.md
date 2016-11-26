@@ -33,7 +33,7 @@ We are testing if we should use the Github wiki, or the wiki we have set up on [
 
 
 #About Techyizu
-* [About Techyizu](): Learn more about the organization.
+* [[About Techyizu]]: Learn more about the organization.
 
 * [Techyizu.org (Homepage)](http://techyizu.org/)
 * [Join the Mailing List](http://eepurl.com/cUNRY)
