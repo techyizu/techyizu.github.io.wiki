@@ -13,7 +13,7 @@ Other Events
 
 About Techyizu
 * [[About Techyizu]]
-* [[Sponsors]]
+* [[Sponsorship]]
 
 For Organizers
 * [[Organizing Events]]
