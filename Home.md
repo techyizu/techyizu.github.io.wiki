@@ -11,7 +11,6 @@ We are testing if we should use the Github wiki, or the wiki we have set up on [
 * [[Techyizu Events]] - The whole list
 
 ## Main Events at Techyizu
-
 * [[Barcamp Shanghai]] - Decentralized Conference
 * [[Designing Shanghai]] - Human Centered Design
 * [[Fail Faster]] - Lean Startup
@@ -30,7 +29,6 @@ We are testing if we should use the Github wiki, or the wiki we have set up on [
 * [Techyizu.org (Homepage)](http://techyizu.org/) - external link
 * [Join the Meetup.com Group](http://meetup.com/techyizu) - external link
 * [Join the Mailing List](http://eepurl.com/cUNRY) - external link
-
 * [[Media Kit]]
 
 ## Support Techyizu 
